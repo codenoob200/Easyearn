@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "13584900020",
+    "project_id": "easyearn-33da3",
+    "storage_bucket": "easyearn-33da3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13584900020:android:7c5ed0789516d9a6081ce1",
+        "android_client_info": {
+          "package_name": "com.adview.earn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZGQiaL2ThZ-ikrljLMOcNGXWrJoW4O5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

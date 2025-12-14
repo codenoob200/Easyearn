@@ -1,0 +1,155 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/java/com/adview/earn/presentation/activities/RegisterActivity.kt",
+      "selection": {
+        "end": {
+          "column": 16,
+          "index": 438,
+          "line": 11
+        },
+        "start": {
+          "column": 16,
+          "index": 438,
+          "line": 11
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/java/com/adview/earn/presentation/activities/UserDashboardActivity.kt",
+      "selection": {
+        "end": {
+          "column": 29,
+          "index": 1275,
+          "line": 35
+        },
+        "start": {
+          "column": 29,
+          "index": 1275,
+          "line": 35
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/java/com/adview/earn/presentation/activities/HistoryActivity.kt",
+      "selection": {
+        "end": {
+          "column": 1,
+          "index": 6160,
+          "line": 168
+        },
+        "start": {
+          "column": 1,
+          "index": 6160,
+          "line": 168
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/java/com/adview/earn/presentation/activities/WatchAdsActivity.kt",
+      "selection": {
+        "end": {
+          "column": 1,
+          "index": 5774,
+          "line": 156
+        },
+        "start": {
+          "column": 1,
+          "index": 5774,
+          "line": 156
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/java/com/adview/earn/data/utils/PrefManager.kt",
+      "selection": {
+        "end": {
+          "column": 7,
+          "index": 402,
+          "line": 12
+        },
+        "start": {
+          "column": 7,
+          "index": 402,
+          "line": 12
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/AndroidManifest.xml",
+      "selection": {
+        "end": {
+          "column": 11,
+          "index": 2855,
+          "line": 70
+        },
+        "start": {
+          "column": 11,
+          "index": 2855,
+          "line": 70
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/java/com/adview/earn/presentation/activities/LoginActivity.kt",
+      "selection": {
+        "end": {
+          "column": 1,
+          "index": 11617,
+          "line": 294
+        },
+        "start": {
+          "column": 1,
+          "index": 11617,
+          "line": 294
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/java/com/adview/earn/presentation/activities/WithdrawActivity.kt",
+      "selection": {
+        "end": {
+          "column": 1,
+          "index": 6617,
+          "line": 196
+        },
+        "start": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/java/com/adview/earn/presentation/activities/WithdrawRequestsActivity.kt",
+      "selection": {
+        "end": {
+          "column": 59,
+          "index": 3342,
+          "line": 84
+        },
+        "start": {
+          "column": 59,
+          "index": 3342,
+          "line": 84
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/java/com/adview/earn/presentation/adapters/WithdrawalAdapter.kt",
+      "selection": {
+        "end": {
+          "column": 1,
+          "index": 3225,
+          "line": 79
+        },
+        "start": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/AndroidIDEProjects/Easyearn/app/src/main/java/com/adview/earn/presentation/activities/WithdrawActivity.kt"
+}
